@@ -5,5 +5,7 @@ extensions:
 exclude:
   - vendor
 warning: true
-#memory-limit: -1
+memory-limit: -1
 no-cache: false
+log-json: false
+log-junit: false
